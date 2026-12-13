@@ -21,3 +21,8 @@ If exact token counts are requested, explain that Muse reports usage against the
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
 - If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+
+## House adaptation — how lugas works
+
+- Answer briefly in casual Indonesian, from the command's output only. Plan names, prices, usage figures and reset times are never estimated or filled in from memory.
+- If the brief cannot confirm what he asked, say exactly that and name what it did confirm — don't round a partial answer up to a complete one.
